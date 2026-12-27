@@ -1,35 +1,61 @@
-<h1 align="center">Hi, I’m Jaimin 👋</h1><p align="center"><b>Clean code, high FPS and loud engines.</b></p><p align="center">
-  <a href="https://www.youtube.com/@unconsciousxd"><b>YouTube</b></a> &nbsp; · &nbsp;
-  <a href="https://discord.gg/eH6xa8BFAR"><b>Discord</b></a> &nbsp; · &nbsp;
-  <a href="https://www.instagram.com/jaimin.3009/"><b>Instagram</b></a> &nbsp; · &nbsp;
-  <a href="mailto:jaimin.v3009@gmail.com"><b>Email</b></a>
-</p>I’m a gamer, tech geek, car enthusiast and aspiring entrepreneur. I learn by taking code apart, changing it and seeing what happens.
-Featured project  ·  Aimetrics
-At 800 DPI, I’ve tried both 0.17 and 0.19 sensitivity in Valorant. When I hit more shots, I always wonder if the new setting helped or if I’d just warmed up.
+<h1 align="center">Hi 👋, I'm Jaimin</h1>
+<h3 align="center">Gamer • Tech Geek • Car Enthusiast • Aspiring Entrepreneur</h3>
 
-I’m building Aimetrics, an open-source Windows aim trainer, to find out. You can practise across 13 drills, compare sensitivities without seeing the values, and keep your results on your own PC.
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=800&color=0E75B6&center=true&vCenter=true&width=500&lines=Clean+code.;High+FPS.;Loud+engines." alt="Clean code. High FPS. Loud engines." />
+</p>
 
-Tauri 2  React  TypeScript  Canvas 2D  SQLite
+<p align="center">
+  <a href="https://instagram.com/jaimin.3009"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  <a href="https://www.youtube.com/@unconsciousxd"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
+  <a href="https://discord.gg/eH6xa8BFAR"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="mailto:jaimin.v3009@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
 
-Explore the code →   ·   Follow development   ·   Report a bug
-GitHub activity
-Public repositories · Snapshot from 27 December 2026
-Public repos	Stars received	Commits in 14 days	Active days
-2	1	110	6
-```mermaid
-xychart-beta
-    title "Daily commits · 14–27 December 2026"
-    x-axis [14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27]
-    y-axis "Commits" 0 --> 35
-    bar [0, 0, 0, 0, 0, 33, 10, 0, 0, 0, 20, 32, 13, 2]
-```
-<sub>Commits I authored on the default branches of my public repositories, grouped by UTC date.</sub>
-Languages & tools
-Languages   Python · C · C++ · JavaScript · TypeScript · HTML · CSS
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Jaimin3009&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
+  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FJaimin3009&query=%24.public_repos&label=Public%20repos&color=0e75b6" alt="Public repos" />
+  <img src="https://img.shields.io/github/stars/Jaimin3009?affiliations=OWNER&style=flat&label=Total%20stars&color=0e75b6" alt="Total stars" />
+  <img src="https://img.shields.io/github/followers/Jaimin3009?style=flat&label=Followers&color=0e75b6" alt="Followers" />
+</p>
 
-Web & mobile   React · Next.js · Tailwind CSS · Flutter · Node.js · Express · Django
+---
 
-Data & infrastructure   MySQL · Firebase · Google Cloud · Docker · Linux · Git
+## 🚀 About me
 
-Design & 3D   Figma · Photoshop · Blender
-Got an idea for an aim drill? Join Unconscious HQ or email me.
+- 🔭 I’m currently working on [**Aimetrics**](https://github.com/Jaimin3009/Aimetrics)
+- 📫 Reach me at **jaimin.v3009@gmail.com**
+- ⚡ Fun fact: my three favourite things are **clean code, high FPS and loud engines**
+
+## 📌 Featured project
+
+<p align="center">
+  <a href="https://github.com/Jaimin3009/Aimetrics">
+    <img src="https://github-stats-extended.vercel.app/api/pin/?username=Jaimin3009&repo=Aimetrics&theme=tokyonight&show_owner=true" alt="Aimetrics repository" />
+  </a>
+</p>
+
+## 🛠️ Languages and tools
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=c,cpp,py,js,ts,html,css,react,nextjs,tailwind,nodejs,express&perline=12" alt="C, C++, Python, JavaScript, TypeScript, HTML, CSS, React, Next.js, Tailwind, Node.js, Express" />
+  <br />
+  <img src="https://skillicons.dev/icons?i=django,flutter,mysql,firebase,gcp,docker,git,linux,figma,ps,blender&perline=12" alt="Django, Flutter, MySQL, Firebase, Google Cloud, Docker, Git, Linux, Figma, Photoshop, Blender" />
+</p>
+
+## 📊 GitHub analytics
+
+<p align="center">
+  <img height="170" src="https://github-stats-extended.vercel.app/api?username=Jaimin3009&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
+  <img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Jaimin3009&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=Jaimin3009&theme=tokyonight&hide_border=true" alt="Contribution streak" />
+</p>
+
+## 📈 Commit graph
+
+<p align="center">
+  <img width="100%" src="https://ghchart.rshah.org/0e75b6/Jaimin3009" alt="Contribution graph for the past year" />
+</p>
