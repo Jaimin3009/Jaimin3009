@@ -1,24 +1,35 @@
-<h1 align="center">Hi 👋, I'm Jaimin</h1>
-<h3 align="center">Gamer • Tech Geek • Car Enthusiast • Aspiring Entrepreneur</h3>
+<h1 align="center">Hi, I’m Jaimin 👋</h1><p align="center"><b>Clean code, high FPS and loud engines.</b></p><p align="center">
+  <a href="https://www.youtube.com/@unconsciousxd"><b>YouTube</b></a> &nbsp; · &nbsp;
+  <a href="https://discord.gg/eH6xa8BFAR"><b>Discord</b></a> &nbsp; · &nbsp;
+  <a href="https://www.instagram.com/jaimin.3009/"><b>Instagram</b></a> &nbsp; · &nbsp;
+  <a href="mailto:jaimin.v3009@gmail.com"><b>Email</b></a>
+</p>I’m a gamer, tech geek, car enthusiast and aspiring entrepreneur. I learn by taking code apart, changing it and seeing what happens.
+Featured project  ·  Aimetrics
+At 800 DPI, I’ve tried both 0.17 and 0.19 sensitivity in Valorant. When I hit more shots, I always wonder if the new setting helped or if I’d just warmed up.
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=jaimin3009&label=Profile%20views&color=0e75b6&style=flat" alt="jaimin3009" /> </p>
+I’m building Aimetrics, an open-source Windows aim trainer, to find out. You can practise across 13 drills, compare sensitivities without seeing the values, and keep your results on your own PC.
 
-- 🔭 I’m currently working on [Aimetrics](https://github.com/Jaimin3009/Aimetrics)
+Tauri 2  React  TypeScript  Canvas 2D  SQLite
 
-- 📫 How to reach me **jaimin.v3009@gmail.com**
+Explore the code →   ·   Follow development   ·   Report a bug
+GitHub activity
+Public repositories · Snapshot from 27 December 2026
+Public repos	Stars received	Commits in 14 days	Active days
+2	1	110	6
+```mermaid
+xychart-beta
+    title "Daily commits · 14–27 December 2026"
+    x-axis [14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27]
+    y-axis "Commits" 0 --> 35
+    bar [0, 0, 0, 0, 0, 33, 10, 0, 0, 0, 20, 32, 13, 2]
+```
+<sub>Commits I authored on the default branches of my public repositories, grouped by UTC date.</sub>
+Languages & tools
+Languages   Python · C · C++ · JavaScript · TypeScript · HTML · CSS
 
-- ⚡ Fun fact **My three favourite things are clean code, high FPS and loud engines.**
+Web & mobile   React · Next.js · Tailwind CSS · Flutter · Node.js · Express · Django
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://instagram.com/jaimin.3009" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="jaimin.3009" height="30" width="40" /></a>
-<a href="https://www.youtube.com/c/unconsciousxd" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="unconsciousxd" height="30" width="40" /></a>
-<a href="https://discord.gg/https://discord.gg/eH6xa8BFAR" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/discord.svg" alt="https://discord.gg/eH6xa8BFAR" height="30" width="40" /></a>
-</p>
+Data & infrastructure   MySQL · Firebase · Google Cloud · Docker · Linux · Git
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.blender.org/" target="_blank" rel="noreferrer"> <img src="https://download.blender.org/branding/community/blender_community_badge_white.svg" alt="blender" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> <a href="https://cloud.google.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nextjs.org/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="nextjs" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> </p>
-
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=jaimin3009&show_icons=true&theme=dark&locale=en&layout=compact" alt="jaimin3009" /></p>
-
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=jaimin3009&show_icons=true&locale=en" alt="jaimin3009" /></p>
+Design & 3D   Figma · Photoshop · Blender
+Got an idea for an aim drill? Join Unconscious HQ or email me.
